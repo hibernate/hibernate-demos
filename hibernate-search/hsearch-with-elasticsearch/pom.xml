@@ -18,7 +18,7 @@
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 		<maven.compiler.release>17</maven.compiler.release>
 
-		<version.org.hibernate.search>8.4.0.Final</version.org.hibernate.search>
+		<version.org.hibernate.search>8.4.1.Final</version.org.hibernate.search>
 
 		<docker-maven-plugin.version>0.48.1</docker-maven-plugin.version>
 		<test.containers.run.skip>false</test.containers.run.skip>
